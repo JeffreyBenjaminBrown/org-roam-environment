@@ -1,0 +1,13 @@
+:PROPERTIES:
+:ID: 87654321-4321-4321-4321-210987654321
+:END:
+#+title: Test Note 2
+
+This is another test org-roam note for testing the visit logging functionality.
+
+* Research Topics
+- Topic A
+- Topic B
+
+* References
+Some references here.

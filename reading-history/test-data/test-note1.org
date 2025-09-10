@@ -1,0 +1,12 @@
+:PROPERTIES:
+:ID: 12345678-1234-1234-1234-123456789012
+:END:
+#+title: Test Note 1
+
+This is a test org-roam note for testing the visit logging functionality.
+
+* Heading 1
+Some content here.
+
+* Heading 2 
+More content here.

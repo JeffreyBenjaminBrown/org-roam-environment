@@ -1,0 +1,12 @@
+* running Docker
+** FIRST: name container
+   CONTAINER_NAME=watcher
+** then
+*** run
+docker run --name "$CONTAINER_NAME" -it -d       \
+  -v /home/jeff/org-roam:/home/ubuntu/host \
+  --platform linux/amd64                         \
+  --user 1000:100                                \
+  jeffreybbrown/hode:latest # PITFALL: New? Latest?
+*** docker exec -it "$CONTAINER_NAME" bash
+*** docker stop $CONTAINER_NAME && docker rm $CONTAINER_NAME
